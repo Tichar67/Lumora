@@ -1,0 +1,336 @@
+body {
+    margin: auto;
+    font-family: "Poppins", sans-serif;
+}
+
+.header {
+    background-color: #f7f3ea;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 28px;
+    padding: 73px 0px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+.uno {
+    max-width: 216px;
+    height: auto;
+}
+
+.main-menu {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 0px 0px 0px 50px;
+    font-size: 20px;
+}
+
+a {
+    color: #1a1a1a;
+    text-decoration: none;
+}
+
+.espacios {
+    background-color: #8fae8f;
+    padding: 17px 0px;
+}
+
+.dos {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.border {
+    display: flex;
+    width: 680px;
+    height: 110px;
+    position: absolute;
+    background-color: hsla(42, 45%, 94%, 0.6);
+    border-radius: 11px;
+    margin-top: 700px;
+}
+
+.subtitulo {
+    /*flex-basis: 470px;*/
+    align-self: center;
+    text-align: center;
+    padding: 0px 30px;
+}
+
+.subtitulo,
+.boton,
+.titulo  {
+    font-size: 32px;
+}
+
+.que {
+    display: flex;
+    justify-content: center;
+    gap: 59px;
+    align-items: center;
+    height: 329px;
+}
+
+.borde {
+    border-radius: 22px;
+    height: 219px;
+    width: 383px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.tres {
+    width: 100%;
+    height: auto;
+    transform: translateY(-79px);
+}
+
+.description {
+    width: 581px;
+
+    padding: 0px 32px;
+}
+
+.cards {
+    display: flex;
+    gap: 100px;
+    text-align: center;
+    padding: 75px 0px;
+    justify-content: center;
+}
+
+.description,
+.box,
+.titulito {
+    font-size: 27px;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #8fae8f;
+    font-weight: bold;
+    width: 296px;
+    height: 169px;
+    border-radius: 11px;
+    flex-direction: column;
+}
+
+.img {
+    width: 38px;
+    height: auto;
+}
+
+.texto {
+    margin-top: 7px;
+}
+
+.title {
+    padding: 20px 0px;
+}
+
+.titulos,
+.espacios,
+.eslogan,
+.call,
+.button {
+    font-size: 48px;
+    text-align: center;
+}
+
+.titulos {
+    padding: 75px 0px;
+}
+
+.title {
+    font-weight: bold;
+}
+
+.title,
+.descripcion {
+    font-size: 16px;
+}
+
+.blanco,
+.cta {
+    color: #f7f3ea
+}
+
+.cta,
+.ofrecemos {
+    background-color:#1a1a1a;
+}
+
+.quees {
+    background-color: #f7f3ea;
+}
+.description,
+.eslogan,
+.que {
+    color: #f7f3ea;
+    background-color: #2f4a3a;
+}
+
+.eslogan {
+    padding: 176px 0px;
+}
+
+.slogan {
+    font-weight:600;
+}
+
+
+.cartas {
+    display: flex;
+    color: #1a1a1a;
+    text-align: center;
+    gap: 100px;
+    justify-content: center;
+}
+
+.one,
+.two,
+.three {
+    background-color: #f7f3ea;
+    border-radius: 11px;
+    width: 296px;
+    height: 227px;
+}
+
+.title,
+.tarjeta {
+    padding: 40px 0px 0px 0px;
+}
+
+.descripcion {
+    padding: 25px 30px 0px 30px;
+    font-weight: normal;
+}
+
+.marco {
+    padding: 176px;
+}
+
+.como {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 0px 300px 214px 300px;
+    flex-wrap: wrap;
+    gap: 32px 100px;
+}
+
+.primer,
+.segundo,
+.tercero,
+.cuarto {
+    align-content: center;
+    color: #8fae8f;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.titulito {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: #1a1a1a;
+    border-style: solid;
+    border-color:#2f4a3a;
+    height: 252px;
+    width: 460px;
+    border-radius: 25px;
+    border-width: 7px;
+    margin-top: 16px;
+}
+
+
+.descripcioncita {
+    align-self: center;
+    font-weight: normal;
+    width: 300px;
+}
+
+.descripcioncita,
+.datos {
+    font-size: 22px;
+}
+
+.boton {
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    width: 490px;
+    height: 114px;
+    background-color: #f7f3ea;
+    border-radius: 20px;
+}
+
+
+
+.cta {
+    padding: 260px 0px;
+}
+
+
+
+.button {
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-top: 63px;
+    background-color: #8fae8f;
+    border-radius: 20px;
+    width: 728px;
+    height: 149px;
+}
+
+.cuatro {
+    justify-self: center;
+    padding: 96px 0px 39px 0px;
+    max-width: 250px;
+    height: auto;
+}
+
+.contacto {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.titulo {
+    margin: 0px 50px;
+    line-height: 2;
+}
+
+.datos {
+    display: flex;
+    justify-content: center;
+    width: 300px;
+}
+
+.img {
+    margin-right: 9px;
+}
+
+.author {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.lucas {
+    font-weight: bolder;
+}
