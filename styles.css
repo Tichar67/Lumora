@@ -203,6 +203,23 @@ a {
     border-radius: 11px;
     width: 296px;
     height: 227px;
+    transition: .8s ease;
+    background-position: center;
+}
+.one:hover, .two:hover, .three:hover {
+    background-color: hsla(144, 22%, 24%, 0.75);
+    color: #f7f3ea;
+    background-size: cover;
+}
+
+.one:hover {
+    background-image: url(Asesoramiento.png);
+}
+.two:hover {    
+    background-image: url(Diseno.png);
+}
+.three:hover {
+    background-image: url(Flora.png);
 }
 
 .title,
@@ -273,8 +290,13 @@ a {
     height: 114px;
     background-color: #f7f3ea;
     border-radius: 20px;
+    transition: .8s ease;
 }
 
+.boton:hover {
+    background-color: #2f4a3a;
+    color: #f7f3ea;
+}
 
 
 .cta {
