@@ -1,3 +1,22 @@
+
+.arrow {
+    position:fixed;
+    max-width: 66px;
+    height: auto;
+    bottom: 65px;
+    right: 90px;
+    z-index: 1;
+    
+}
+.back {
+    width: 66px;
+    height: 66px;
+    background-color:#eed1a0;
+    border-radius: 25px;
+}
+html {
+    scroll-behavior: smooth;
+}
 body {
     margin: auto;
     font-family: "Poppins", sans-serif;
@@ -17,7 +36,7 @@ img {
     height: auto;
 }
 .uno {
-    max-width: 216px;
+    width: 216px;
     height: auto;
 }
 
@@ -64,9 +83,8 @@ a {
 }
 
 .subtitulo,
-.boton,
 .titulo  {
-    font-size: 32px;
+    font-size: clamp(20px, 6.2vw, 32px);
 }
 
 .que {
@@ -100,18 +118,24 @@ a {
 
 .cards {
     display: flex;
-    gap: 100px;
+    gap: clamp(50px, 0vw, 100px);
     text-align: center;
     padding: 75px 0px;
     justify-content: center;
+    flex-wrap: wrap;
 }
 
-.description,
-.box,
 .titulito {
-    font-size: 27px;
+    font-size: clamp(1.125rem, 0.867vw + 0.907rem, 1.688rem);
 }
 
+.box {
+    font-size: clamp(1.5rem, 0.289vw + 1.427rem, 1.688rem);
+}
+
+.description{
+    font-size: clamp(0.813rem, 1.349vw + 0.474rem, 1.688rem);
+}
 .box {
     display: flex;
     align-items: center;
@@ -138,25 +162,14 @@ a {
 }
 
 .titulos,
-.espacios,
-.eslogan,
-.call,
-.button {
-    font-size: 48px;
+.espacios {
+    font-size: clamp(2rem, 1.541vw + 1.613rem, 3rem);
     text-align: center;
 }
 
+
 .titulos {
-    padding: 75px 0px;
-}
-
-.title {
-    font-weight: bold;
-}
-
-.title,
-.descripcion {
-    font-size: 16px;
+    padding: clamp(62px, 1.25vw + 56.97px, 75px) 0px;
 }
 
 .blanco,
@@ -180,7 +193,9 @@ a {
 }
 
 .eslogan {
-    padding: 176px 0px;
+    font-size: clamp(1.688rem, 2.023vw + 1.179rem, 3rem);
+    text-align: center;
+    padding: clamp(101px, 7.23vw + 71.95px, 176px) 0px;
 }
 
 .slogan {
@@ -192,8 +207,9 @@ a {
     display: flex;
     color: #1a1a1a;
     text-align: center;
-    gap: 100px;
+    gap: clamp(32px, 8vw, 67px);
     justify-content: center;
+    flex-wrap: wrap;
 }
 
 .one,
@@ -201,10 +217,18 @@ a {
 .three {
     background-color: #f7f3ea;
     border-radius: 11px;
-    width: 296px;
-    height: 227px;
+    width: clamp(278px, 1.73vw + 271.03px, 296px);
+    aspect-ratio: 296 / 227;
+    height: auto;
+    min-height: 0;
     transition: .8s ease;
     background-position: center;
+    /*
+    width: clamp(278px, 1.73vw + 271.03px, 296px);
+    aspect-ratio: 296 / 227;
+    height: auto;
+    min-height: 0;
+    */
 }
 .one:hover, .two:hover, .three:hover {
     background-color: hsla(144, 22%, 24%, 0.75);
@@ -222,6 +246,15 @@ a {
     background-image: url(Flora.png);
 }
 
+.title {
+    font-weight: bold;
+}
+
+.title,
+.descripcion {
+    font-size: clamp(0.75rem, 0.38vw + 0.65rem, 1rem);
+}
+
 .title,
 .tarjeta {
     padding: 40px 0px 0px 0px;
@@ -232,16 +265,14 @@ a {
     font-weight: normal;
 }
 
-.marco {
-    padding: 176px;
-}
 
 .como {
     display: flex;
     justify-content: center;
     text-align: center;
-    padding: 0px 300px 214px 300px;
+    padding-bottom: clamp(82px, 12.72vw + 30.88px, 214px);
     flex-wrap: wrap;
+    margin: 0px 150px;
     gap: 32px 100px;
 }
 
@@ -262,8 +293,10 @@ a {
     color: #1a1a1a;
     border-style: solid;
     border-color:#2f4a3a;
-    height: 252px;
-    width: 460px;
+    width: clamp(338px, 11.85vw + 290.36px, 461px);
+    aspect-ratio: 461 / 252;
+    height: auto;
+    min-height: 0;
     border-radius: 25px;
     border-width: 7px;
     margin-top: 16px;
@@ -274,25 +307,31 @@ a {
     align-self: center;
     font-weight: normal;
     width: 300px;
+    font-size: clamp(1.063rem, 0.482vw + 0.941rem, 1.375rem);
 }
 
-.descripcioncita,
 .datos {
     font-size: 22px;
 }
 
+.marco {
+    justify-self: center;
+    padding: clamp(72px, 6.65vw + 45.28px ,141px);
+}
+
 .boton {
     display: flex;
-    justify-self: center;
     justify-content: center;
     align-items: center;
-    width: 490px;
-    height: 114px;
+    width: clamp(338px, 14.64vw + 279.12px, 490px);
+    aspect-ratio: 490 / 114;
+    height: auto;
+    min-height: 0;
     background-color: #f7f3ea;
     border-radius: 20px;
     transition: .8s ease;
+    font-size: clamp(1.375rem, 1.1329rem + 0.9634vw, 2rem);
 }
-
 .boton:hover {
     background-color: #2f4a3a;
     color: #f7f3ea;
@@ -300,9 +339,14 @@ a {
 
 
 .cta {
-    padding: 260px 0px;
+    /*padding: 260px 0px;*/
+    padding: clamp(102px, 15.22vw + 40.81px, 260px) 0px;
 }
 
+.call {
+    font-size: clamp(1.188rem, 2.794vw + 0.485rem, 3rem);
+    text-align: center;
+}
 
 
 .button {
@@ -311,13 +355,16 @@ a {
     justify-content: center;
     align-items: center;
     font-weight: bold;
-    margin-top: 63px;
+    margin-top: clamp(27px, 3.56vw + 11.67px, 63px);
     background-color: #8fae8f;
     border-radius: 20px;
-    width: 728px;
-    height: 149px;
+    width: clamp(203px, 28.61vw + 87.98px, 500px);
+    aspect-ratio: 500 / 149;
+    height: auto;
+    min-height: 0;
+    font-size: clamp(1.25rem, 2.697vw + 0.572rem, 3rem);
+    text-align: center;
 }
-
 .cuatro {
     justify-self: center;
     padding: 96px 0px 39px 0px;
