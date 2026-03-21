@@ -5,6 +5,7 @@
 <meta charset="UTC-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lumora</title>
+<script src="script.js" defer></script>
 <link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,12 +23,18 @@ rel="stylesheet">
     <div class="main-container">
         <div class="header" id="top">
             <div class="uno"><img src="Lumora.png"></div>
+            <button id="open-sidebar-button" onclick="openSidebar()">
+                    <img src="MenuOutline.svg">
+                </button>
             <div class="main-menu">
-                <a href="" id="top">Inicio</a>
-                <a href="#quees">¿Qué es Lumora?</a>
-                <a href="#ofrecemos">¿Qué ofrecemos?</a>
-                <a href="#funciona">¿Cómo funciona?</a>
-                <a href="#contacto">Contacto</a>
+                <ul>
+                    <li><button id="close-sidebar-button" onclick="closeSidebar()"><img src="XOutline.svg"></button></li>
+                    <li><a href="" id="top">Inicio</a></li>
+                    <li><a href="#quees">¿Qué es Lumora?</a></li>
+                    <li><a href="#ofrecemos">¿Qué ofrecemos?</a></li>
+                    <li><a href="#funciona">¿Cómo funciona?</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
             </div>
         </div>
         <div class="content">
