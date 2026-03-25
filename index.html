@@ -13,6 +13,8 @@
 rel="stylesheet">
 </head>
 
+
+
 <body>
     <div class="arrow">
         <div class="back">
@@ -25,17 +27,25 @@ rel="stylesheet">
             <div class="uno"><img src="Lumora.png"></div>
             <button id="open-sidebar-button" onclick="openSidebar()">
                     <img src="MenuOutline.svg">
-                </button>
+            </button>
             <div class="main-menu">
                 <ul>
-                    <li><button id="close-sidebar-button" onclick="closeSidebar()"><img src="XOutline.svg"></button></li>
-                    <li><a href="" id="top">Inicio</a></li>
-                    <li><a href="#quees">¿Qué es Lumora?</a></li>
-                    <li><a href="#ofrecemos">¿Qué ofrecemos?</a></li>
-                    <li><a href="#funciona">¿Cómo funciona?</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
+                    <li><button id="close-sidebar-button" onclick="closeSidebar()">
+                        <img src="XOutline.svg"></button>
+                        <img src="LUMORA_b.png" id="lum-sidebar">
+                    </li>
+                    
+                    <div id="list">
+                    <li><a href="#" onclick="closeSidebar()">Inicio</a></li>
+                    <li><a href="#quees" onclick="closeSidebar()">¿Qué es Lumora?</a></li>
+                    <li><a href="#ofrecemos" onclick="closeSidebar()">¿Qué ofrecemos?</a></li>
+                    <li><a href="#funciona" onclick="closeSidebar()">¿Cómo funciona?</a></li>
+                    <li><a href="#contacto" onclick="closeSidebar()">Contacto</a></li></div>
+                    <li id="sidebar-button"><a href="#contacto" onclick="closeSidebar()">Empezar mi espacio</a></li>
+                    <li id="sidebar-cta">Diseño natural para tu bienestar.</li>
                 </ul>
             </div>
+            <div id="overlay" onclick="closeSidebar()"></div>
         </div>
         <div class="content">
             <div class="inicio">
