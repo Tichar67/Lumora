@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumora</title>
+<script src="../assets/js/script.js" defer></script>
+<link rel="stylesheet" href="../assets/css/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+    <div class="arrow">
+        <div class="back">
+            <a href="#top">
+                <img src="../assets/img/Arrow.svg"></a>
+        </div>
+    </div>
+    <div class="main-container">
+        <div class="header" id="top">
+            <div class="uno"><img src="../assets/img/Lumora.png"></div>
+            <div class="bar"><button id="open-sidebar-button" onclick="openSidebar()">
+                    <img src="../assets/img/MenuOutline.svg">
+                </button>
+
+                <div class="main-menu">
+                    <ul>
+                        <li><button id="close-sidebar-button" onclick="closeSidebar()">
+                                <img src="../assets/img/XOutline.svg"></button>
+                            <img src="../assets/img/LUMORA_b.png" id="lum-sidebar">
+                        </li>
+
+                        <div id="list">
+                            <li><a href="#" onclick="closeSidebar()">Home</a></li>
+                            <li><a href="#quees" onclick="closeSidebar()">What is Lumora?</a></li>
+                            <li><a href="#ofrecemos" onclick="closeSidebar()">What we offer</a></li>
+                            <li><a href="#funciona" onclick="closeSidebar()">How it works</a></li>
+                            <li><a href="#contacto" onclick="closeSidebar()">Contact</a></li>
+                        </div>
+                        <li id="sidebar-button"><a href="#contacto" onclick="closeSidebar()">Start my space</a></li>
+                        <li id="sidebar-cta">Natural design for your well-being.</li>
+                    </ul>
+                </div>
+                <button class="language">
+                    <a href="../index.html" class="language-button">
+                        <img src="../assets/img/GlobeAltOutline.svg">
+                        ES
+                    </a>
+                </button>
+            </div>
+
+
+            <div id="overlay" onclick="closeSidebar()"></div>
+        </div>
+        <div class="content">
+            <div class="inicio">
+                <div class="espacios">
+                    <div class="blanco">We create spaces that breathe</div>
+                </div>
+                <div class="dos"><img src="../assets/img/Quees.png">
+                    <div class="border">
+                        <div class="subtitulo">Plant-based design to transform your home into a natural sanctuary</div>
+                    </div>
+                </div>
+            </div>
+            <div class="quees">
+                <div class="titulos" id="quees">What is Lumora?</div>
+                <div class="que">
+                    <div class="borde">
+                        <div class="tres"><img src="../assets/img/Ejemplo.png"></div>
+                    </div>
+                    <div class="description">Lumora is a botanical design studio.
+                        <br>We combine aesthetics, well-being, and local nature to create spaces with identity.
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="box">
+                        <img src="../assets/img/Vector1.svg" class="img">
+                        <div class="texto">Well-being</div>
+                    </div>
+                    <div class="box">
+                        <img src="../assets/img/Vector2.svg" class="img">
+                        <div class="texto">Design</div>
+                    </div>
+                    <div class="box">
+                        <img src="../assets/img/Vector3.svg" class="img">
+                        <div class="texto">Local flora</div>
+                    </div>
+                </div>
+            </div>
+            <div class="ofrecemos">
+                <div class="titulos">
+                    <div class="blanco" id="ofrecemos">What we offer</div>
+                </div>
+                <div class="cartas">
+                    <div class="one">
+                        <div class="title">Personalized advice
+                            <div class="descripcion">Visual proposals for homes and offices.</div>
+                        </div>
+                    </div>
+                    <div class="two">
+                        <div class="title">Design
+                            <div class="descripcion">We create environments that reduce stress and improve your quality
+                                of life.</div>
+                        </div>
+                    </div>
+                    <div class="three">
+                        <div class="title">Local flora
+                            <div class="descripcion">We help you choose the ideal plant based on your light, space, and
+                                available time.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="marco"><a href="#contacto">
+                        <div class="boton">I want my Lumora space</div>
+                    </a></div>
+            </div>
+            <div class="eslogan">
+                We don't sell plants.
+                <div class="slogan">We sell well-being.</div>
+            </div>
+            <div class="funciona">
+                <div class="titulos" id="funciona">How it works?</div>
+                <div class="como">
+                    <div class="primer">01
+                        <div class="titulito">
+                            <div class="tarjeta">Tell us about your space</div>
+                            <div class="descripcioncita">Complete a short form about light, size, and style.</div>
+                        </div>
+                    </div>
+                    <div class="segundo">02
+                        <div class="titulito">
+                            <div class="tarjeta">We analyze your environment</div>
+                            <div class="descripcioncita">We evaluate the best option for your space.</div>
+                        </div>
+                    </div>
+                    <div class="tercero">03
+                        <div class="titulito">
+                            <div class="tarjeta">We design the proposal</div>
+                            <div class="descripcioncita">We send you a selection tailored just for you.</div>
+                        </div>
+                    </div>
+                    <div class="cuarto">04
+                        <div class="titulito">
+                            <div class="tarjeta">Transform your rooms</div>
+                            <div class="descripcioncita">Add green. Start living differently.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cta">
+                <div class="call">Your space can breathe differently</div>
+                <a href="#contacto">
+                    <div class="button">Start now</div>
+                </a>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="logo">
+                <div class="cuatro"><img src="../assets/img/Lumora.png"></div>
+            </div>
+            <div class="contacto" id="contacto">
+                <div class="titulo">Contact
+                    <div class="datos"><img src="../assets/img/MailOutline.svg" class="img">
+                        lumora@email.com</div>
+                    <div class="datos"><img src="../assets/img/PhoneOutline.svg" class="img">
+                        +54 (364) 000-0000</div>
+                </div>
+            </div>
+            <div class="author">Powered by&nbsp;<div class="lucas"><a
+                        href="https://www.behance.net/lucasmfernand1">Lucas.</a></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
