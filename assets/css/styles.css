@@ -36,7 +36,7 @@ img {
     height: auto;
 }
 
-.uno {
+.picture-1 {
     width: 216px;
     height: auto;
     display: flex;
@@ -126,7 +126,7 @@ a {
     text-align: center;
 }
 
-.dos {
+.picture-2 {
     position: relative;
     display: flex;
     justify-content: center;
@@ -146,15 +146,11 @@ a {
     margin-top: clamp(135px, 54.43vw - 83.81px, 700px);
 }
 
-.subtitulo {
+.subtitle {
     align-self: center;
     text-align: center;
     padding: 0px clamp(0px, 2.89vw - 11.62px, 30px);
     font-size: clamp(0.875rem, 1.085vw + 0.602rem, 2rem);
-}
-
-.titulo {
-    font-size: clamp(20px, 6.2vw, 32px);
 }
 
 .que {
@@ -165,7 +161,7 @@ a {
     height: 329px;
 }
 
-.borde {
+.que-border {
     border-radius: clamp(6.8px, 1.46vw + 0.91px, 22px);
     overflow: hidden;
     display: flex;
@@ -178,7 +174,7 @@ a {
     margin: 0px 0px 0px clamp(0px, -3.08vw + 44.38px, 32px);
 }
 
-.tres {
+.picture-3 {
     width: 100%;
     height: auto;
     transform: translateY(clamp(-79px, -5.49vw - 0.07px, -22px));
@@ -200,11 +196,7 @@ a {
     flex-wrap: wrap;
 }
 
-.titulito {
-    font-size: clamp(1.125rem, 0.867vw + 0.907rem, 1.688rem);
-}
-
-.box {
+.cards-box {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -220,25 +212,26 @@ a {
 .img {
     width: 38px;
     height: auto;
+    margin-right: 9px;
 }
 
-.texto {
+.cards-title {
     margin-top: 7px;
     color: #1a1a1a;
 }
 
-.title {
+.ofrecemos-cards-title {
     padding: 20px 0px;
 }
 
-.titulos {
+.titles {
     font-size: clamp(2rem, 1.541vw + 1.613rem, 3rem);
     text-align: center;
     padding: clamp(62px, 1.25vw + 56.97px, 75px) 0px;
 }
 
 
-.blanco,
+.white,
 .cta {
     color: #f7f3ea
 }
@@ -255,24 +248,24 @@ a {
 }
 
 .description,
-.eslogan,
+.slogan,
 .que {
     color: #f7f3ea;
     background-color: #2f4a3a;
 }
 
-.eslogan {
+.slogan {
     font-size: clamp(1.688rem, 2.023vw + 1.179rem, 3rem);
     text-align: center;
     padding: clamp(101px, 7.23vw + 71.95px, 176px) 0px;
 }
 
-.slogan {
+.slogan-1 {
     font-weight: 600;
 }
 
 
-.cartas {
+.ofrecemos-cards {
     display: flex;
     color: #1a1a1a;
     text-align: center;
@@ -281,9 +274,9 @@ a {
     flex-wrap: wrap;
 }
 
-.one,
-.two,
-.three {
+.ofrecemos-cards-1,
+.ofrecemos-cards-2,
+.ofrecemos-cards-3 {
     background-color: #f7f3ea;
     border-radius: 11px;
     width: 296px;
@@ -294,42 +287,42 @@ a {
     background-position: center;
 }
 
-.one:hover,
-.two:hover,
-.three:hover {
+.ofrecemos-cards-1:hover,
+.ofrecemos-cards-2:hover,
+.ofrecemos-cards-3:hover {
     background-color: hsla(144, 22%, 24%, 0.75);
     color: #f7f3ea;
     background-size: cover;
 }
 
-.one:hover {
+.ofrecemos-cards-1:hover {
     background-image: url(../img/Asesoramiento.png);
 }
 
-.two:hover {
+.ofrecemos-cards-2:hover {
     background-image: url(../img/Diseno.png);
 }
 
-.three:hover {
+.ofrecemos-cards-3:hover {
     background-image: url(../img/Flora.png);
 }
 
-.title {
+.ofrecemos-cards-title {
     font-weight: bold;
 }
 
-.title,
-.tarjeta {
+.ofrecemos-cards-title,
+.funciona-como-card {
     padding: 40px 0px 0px 0px;
 }
 
-.descripcion {
+.ofrecemos-cards-des {
     padding: 25px 30px 0px 30px;
     font-weight: normal;
 }
 
 
-.como {
+.funciona-como {
     display: flex;
     justify-content: center;
     text-align: center;
@@ -340,10 +333,10 @@ a {
     margin: auto;
 }
 
-.primer,
-.segundo,
-.tercero,
-.cuarto {
+.funciona-como-1,
+.funciona-como-2,
+.funciona-como-3,
+.funciona-como-4 {
     align-content: center;
     justify-items: center;
     color: #8fae8f;
@@ -351,7 +344,7 @@ a {
     font-weight: bold;
 }
 
-.titulito {
+.funciona-como-title {
     display: flex;
     flex-direction: column;
     gap: 30px;
@@ -365,26 +358,25 @@ a {
     border-radius: 25px;
     border-width: 7px;
     margin-top: 16px;
+    font-size: clamp(1.125rem, 0.867vw + 0.907rem, 1.688rem);
+
 }
 
-
-.descripcioncita {
+.funciona-como-des {
     align-self: center;
     font-weight: normal;
     width: 300px;
     font-size: clamp(1.063rem, 0.482vw + 0.941rem, 1.375rem);
 }
 
-.datos {
-    font-size: 22px;
-}
 
-.marco {
+
+.ofrecemos-button {
     justify-self: center;
     padding: clamp(72px, 6.65vw + 45.28px, 141px) 0px;
 }
 
-.boton {
+.ofrecemos-button-1 {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -398,7 +390,7 @@ a {
     font-size: clamp(1.375rem, 1.1329rem + 0.9634vw, 2rem);
 }
 
-.boton:hover {
+.ofrecemos-button-1:hover {
     background-color: #2f4a3a;
     color: #f7f3ea;
 }
@@ -408,13 +400,13 @@ a {
     padding: clamp(102px, 15.22vw + 40.81px, 260px) 0px;
 }
 
-.call {
+.cta-call {
     font-size: clamp(1.188rem, 2.794vw + 0.485rem, 3rem);
     text-align: center;
 }
 
 
-.button {
+.cta-button {
     display: flex;
     justify-self: center;
     justify-content: center;
@@ -432,36 +424,35 @@ a {
     color: #f7f3ea;
 }
 
-.cuatro {
+.footer-img {
     justify-self: center;
     padding: 96px 0px 39px 0px;
     max-width: 250px;
     height: auto;
 }
 
-.contacto {
+.footer-contact {
     display: flex;
     justify-content: center;
     gap: 20px;
     text-align: center;
 }
 
-.titulo {
+.footer-title {
+    font-size: clamp(20px, 6.2vw, 32px);
     margin: 0px 50px;
     line-height: 2;
 }
 
-.datos {
+.footer-info {
     display: flex;
     justify-content: center;
     width: 300px;
+
+    font-size: 22px;
 }
 
-.img {
-    margin-right: 9px;
-}
-
-.author {
+.footer-author {
     display: flex;
     justify-content: center;
     padding: 50px;
